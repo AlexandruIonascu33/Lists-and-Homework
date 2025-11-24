@@ -1,6 +1,6 @@
 # Advanced Python Practice — Data Structures, Scope & `match`
 
-This assignment is meant for students who have finished the basic exercises (variables, input, casting, conditionals, functions) and want to explore more Python features:
+This assignment is meant for students who to explore more Python features:
 
 * lists
 * tuples
